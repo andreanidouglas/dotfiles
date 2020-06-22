@@ -1,0 +1,7 @@
+# Aliases for bash
+
+alias vim=nvim
+alias ls="ls --color"
+alias grep="grep --color"
+alias egrep="grep -e"
+

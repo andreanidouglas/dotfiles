@@ -1,0 +1,7 @@
+# Bash paths and env variables
+HOME=/home/cmte; export HOME
+GOPATH=/home/cmte/go; export GOPATH
+
+# Set $PATH
+[ -f /etc/profile ] && . /etc/profile
+PATH=$PATH:$HOME/.bin:$HOME/cmte/.local/bin:$GOPATH/bin; export PATH
