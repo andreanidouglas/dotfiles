@@ -4,5 +4,7 @@ HOME=/home/cmte
 DOTFILES=/home/cmte/dotfiles
 LOCAL=$HOME/.config/nvim
 
-rm $LOCAL/init.vim
+[ -d $LOCLA ] && mkdir -p $LOCAL
+
+rm $LOCAL/init.vim 2>&1 > /dev/null
 ln -s $DOTFILES/nvim/init.vim $LOCAL/init.vim
