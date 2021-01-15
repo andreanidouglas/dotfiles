@@ -57,21 +57,21 @@
     <keepBorder>yes</keepBorder>
     <animateIconify>yes</animateIconify>
     <font place="ActiveWindow">
-      <name>sans</name>
+      <name>Noto Sans</name>
       <size>8</size>
       <!-- font size in points -->
-      <weight>bold</weight>
+      <weight>Normal</weight>
       <!-- 'bold' or 'normal' -->
-      <slant>normal</slant>
+      <slant>Normal</slant>
       <!-- 'italic' or 'normal' -->
     </font>
     <font place="InactiveWindow">
-      <name>sans</name>
+      <name>Noto Sans</name>
       <size>8</size>
       <!-- font size in points -->
-      <weight>bold</weight>
+      <weight>Normal</weight>
       <!-- 'bold' or 'normal' -->
-      <slant>normal</slant>
+      <slant>Normal</slant>
       <!-- 'italic' or 'normal' -->
     </font>
     <font place="MenuHeader">
@@ -181,7 +181,12 @@
     <!-- Custom keybindings -->
     <keybind key="A-Return">
       <action name="Execute">
-        <command>urxvt</command>
+        <command>terminator</command>
+      </action>
+    </keybind>
+    <keybind key="A-semicolon">
+      <action name="Execute">
+        <command>rofi -show emoji</command>
       </action>
     </keybind>
     <keybind key="A-d">
@@ -189,6 +194,18 @@
         <command>rofi -show run</command>
       </action>
     </keybind>
+    <keybind key="XF86MonBrightnessUp">
+            <action name="Execute">
+                    <command>brightnessctl s +10%</command>
+            </action>
+    </keybind>
+    <keybind key="XF86MonBrightnessDown">
+            <action name="Execute">
+                    <command>brightnessctl s 10%-</command>
+            </action>
+    </keybind>
+
+
     <!-- Keybindings for desktop switching -->
     <keybind key="C-A-Left">
       <action name="GoToDesktop">

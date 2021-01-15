@@ -1,3 +1,5 @@
-compton &
+picom &
 tint2 &
-
+nm-applet &
+volumeicon &
+nitrogen --restore &

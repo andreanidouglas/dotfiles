@@ -1,6 +1,8 @@
 syntax on
 filetype plugin indent on
 
+
+
 " Plugins
 call plug#begin('~/.vim/plugged')
 	Plug 'chriskempson/base16-vim'
@@ -18,14 +20,22 @@ set tabstop=4 softtabstop=4
 set expandtab
 set smartindent
 set completeopt=menuone,noinsert,noselect
-
+set noswapfile
+set nobackup
+set scrolloff=8
+set signcolumn=yes
+set nowrap
+set nu
+set hidden
+set undodir=~/.config/nvim/undodir
+set undofile
 " Lsp configuration for multiple languages
-lua require'lspconfig'.rust_analyzer.setup({})
-lua require'lspconfig'.gopls.setup{on_attach=require'completion'.on_attach}
 lua require'lspconfig'.bashls.setup{}
 lua require'lspconfig'.jsonls.setup{}
-lua require'lspconfig'.jedi_language_server.setup{}
-
+lua require'lspconfig'.jedi_language_server.setup{on_attach=require'completion'.on_attach }
+lua require'lspconfig'.gopls.setup{ on_attach=require'completion'.on_attach }
+lua require'lspconfig'.rust_analyzer.setup{ on_attach=require'completion'.on_attach }
+lua require'lspconfig'.clangd.setup{ on_attach=require'completion'.on_attach }
 " Use <Tab> and <S-Tab> to navigate through popup menu
 inoremap <expr> <Tab>   pumvisible() ? "\<C-n>" : "\<Tab>"
 inoremap <expr> <S-Tab> pumvisible() ? "\<C-p>" : "\<S-Tab>"
@@ -45,4 +55,9 @@ colorscheme material
 
 " Tree-sitter config
 lua require'nvim-treesitter.configs'.setup { highlight = { enable = true } }
+
+" keyboard shortcut options
+let mapleader = " "
+nnoremap <leader>n gt
+nnoremap <leader>m gT
 
