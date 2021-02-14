@@ -1,24 +1,5 @@
-Xft.dpi:			            120
+Xft.dpi:			            96
 Xft.antialias:			        true
-URxvt*termName:                 rxvt-256color
-URxvt.depth:                    32
-URxvt*lineSpace:                0
-URxvt.letterSpace:              0
-URxvt.iso14755:                 false
-URxvt.iso14755_52:              false
-URxvt*geometry:                 160x80
-URxvt.scrollBar:                false
-URxvt*loginShell:               true
-URxvt.perl-ext-common:          default,clipboard,selection-to-clipboard
-URxvt.keysym.Shift-Control-C:   perl:clipboard:copy
-URxvt.keysym.Shift-Control-V:   perl:clipboard:paste
-URxvt.clipboard.autocopy:       true
-URxvt.font: xft:Source Code Pro:pixelsize=12:Regular
-URxvt.boldFont: xft:Source Code Pro:pixelsize=12:Bold
-URxvt.italicFont: xft:Source Code Pro:pixelsize=12:Italic
-URxvt.boldItalicFont: xft:Source Code Pro:pixelsize=12:Bold:Italic
-URxvt.visualBell:		true
-
 
 ! Colors
 *background:   [97]#282a36
