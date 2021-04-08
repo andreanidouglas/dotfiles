@@ -1,8 +1,6 @@
 syntax on
 filetype plugin indent on
 
-
-
 " Plugins
 call plug#begin('~/.vim/plugged')
 	Plug 'chriskempson/base16-vim'
@@ -10,6 +8,9 @@ call plug#begin('~/.vim/plugged')
 	Plug 'neovim/nvim-lspconfig'
 	Plug 'nvim-lua/completion-nvim'
 	Plug 'kaicataldo/material.vim', { 'branch': 'main' }
+    Plug 'nvim-lua/popup.nvim'
+    Plug 'nvim-lua/plenary.nvim'
+    Plug 'nvim-telescope/telescope.nvim'
 call plug#end()
 
 " General vim configurations
@@ -61,3 +62,8 @@ let mapleader = " "
 nnoremap <leader>n gt
 nnoremap <leader>m gT
 
+" Telescope shortcuts
+nnoremap <leader>ff <cmd>Telescope find_files<cr>
+nnoremap <leader>fg <cmd>Telescope live_grep<cr>
+nnoremap <leader>fb <cmd>Telescope buffers<cr>
+nnoremap <leader>fh <cmd>Telescope help_tags<cr>
