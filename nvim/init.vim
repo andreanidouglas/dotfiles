@@ -30,20 +30,7 @@ set nu
 set hidden
 set undodir=~/.config/nvim/undodir
 set undofile
-" Lsp configuration for multiple languages
-lua require'lspconfig'.bashls.setup{}
-lua require'lspconfig'.jsonls.setup{}
-lua require'lspconfig'.jedi_language_server.setup{on_attach=require'completion'.on_attach }
-lua require'lspconfig'.gopls.setup{ on_attach=require'completion'.on_attach }
-lua require'lspconfig'.rust_analyzer.setup{ on_attach=require'completion'.on_attach }
-lua require'lspconfig'.clangd.setup{ on_attach=require'completion'.on_attach }
-" Use <Tab> and <S-Tab> to navigate through popup menu
-inoremap <expr> <Tab>   pumvisible() ? "\<C-n>" : "\<Tab>"
-inoremap <expr> <S-Tab> pumvisible() ? "\<C-p>" : "\<S-Tab>"
 
-
-" Avoid showing message extra message when using completion
-set shortmess+=c
 
 "  Theme settings
 "  https://github.com/kaicataldo/material.vim
@@ -52,6 +39,26 @@ if (has('termguicolors'))
 endif
 let g:material_theme_style = 'darker'
 colorscheme material
+
+
+" Lsp configuration for multiple languages
+lua require'lspconfig'.bashls.setup{}
+lua require'lspconfig'.jsonls.setup{}
+lua require'lspconfig'.pyls.setup{ on_attach=require'completion'.on_attach }
+lua require'lspconfig'.gopls.setup{ on_attach=require'completion'.on_attach }
+lua require'lspconfig'.rust_analyzer.setup{ on_attach=require'completion'.on_attach }
+lua require'lspconfig'.clangd.setup{ on_attach=require'completion'.on_attach }
+
+" auto complete matching strategy
+let g:completion_matching_strategy_list = ['exact', 'substring', 'fuzzy']
+
+" Use <Tab> and <S-Tab> to navigate through popup menu
+inoremap <expr> <Tab>   pumvisible() ? "\<C-n>" : "\<Tab>"
+inoremap <expr> <S-Tab> pumvisible() ? "\<C-p>" : "\<S-Tab>"
+
+
+" Avoid showing message extra message when using completion
+set shortmess+=c
 
 
 " Tree-sitter config
