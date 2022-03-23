@@ -32,5 +32,3 @@ export MOZ_X11_EGL=1
 
 
 export PATH=$PATH:/home/cmte/bin
-
-source '/home/cmte/lib/azure-cli/az.completion'
