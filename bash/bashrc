@@ -30,3 +30,7 @@ source "$HOME/.cargo/env"
 export MOZ_X11_EGL=1
 . "$HOME/.cargo/env"
 
+
+export PATH=$PATH:/home/cmte/bin
+
+source '/home/cmte/lib/azure-cli/az.completion'

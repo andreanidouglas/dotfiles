@@ -14,6 +14,7 @@ call plug#begin('~/.vim/plugged')
 	Plug 'hrsh7th/cmp-cmdline'
 
 	" For vsnip users.
+    Plug 'L3MON4D3/LuaSnip' 
     Plug 'saadparwaiz1/cmp_luasnip'
 	""Plug 'hrsh7th/vim-vsnip'
 
