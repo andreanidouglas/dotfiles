@@ -6,7 +6,6 @@ call plug#begin('~/.vim/plugged')
 	
 	Plug 'neovim/nvim-lspconfig'
 
-	Plug 'hrsh7th/nvim-cmp'
 	Plug 'neovim/nvim-lspconfig'
     Plug 'hrsh7th/cmp-nvim-lsp'
 	Plug 'hrsh7th/cmp-buffer'
@@ -14,7 +13,12 @@ call plug#begin('~/.vim/plugged')
 	Plug 'hrsh7th/cmp-cmdline'
 
 	" For vsnip users.
-    Plug 'L3MON4D3/LuaSnip' 
+    Plug 'L3MON4D3/LuaSnip'
+	Plug 'hrsh7th/nvim-cmp'
+    Plug 'hrsh7th/cmp-buffer'
+    Plug 'hrsh7th/cmp-path'
+    Plug 'hrsh7th/cmp-nvim-lua'
+    Plug 'hrsh7th/cmp-nvim-lsp'
     Plug 'saadparwaiz1/cmp_luasnip'
 	""Plug 'hrsh7th/vim-vsnip'
 
