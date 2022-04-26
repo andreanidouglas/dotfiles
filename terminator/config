@@ -6,7 +6,7 @@
     background_darkness = 0.97
     background_type = transparent
     cursor_color = "#aaaaaa"
-    font = Source Code Pro 10
+    font = Hack 12
     show_titlebar = False
     scrollbar_position = hidden
     use_system_font = False
