@@ -1,6 +1,9 @@
 syntax on
 filetype plugin indent on
 
+
+let mapleader = " "
+
 " Plugins
 call plug#begin('~/.vim/plugged')
 	
@@ -69,14 +72,13 @@ colorscheme material
 
 
 " Use <Tab> and <S-Tab> to navigate through popup menu
-inoremap <expr> <Tab>   pumvisible() ? "\<C-n>" : "\<Tab>"
-inoremap <expr> <S-Tab> pumvisible() ? "\<C-p>" : "\<S-Tab>"
+"inoremap <expr> <Tab>   pumvisible() ? "\<C-n>" : "\<Tab>"
+"inoremap <expr> <S-Tab> pumvisible() ? "\<C-p>" : "\<S-Tab>"
 
 " Tree-sitter config
 lua require'nvim-treesitter.configs'.setup { highlight = { enable = true }, incremental_selection = { enable = true }, textobjects = { enable = true }}
 
 " keyboard shortcut options
-let mapleader = " "
 nnoremap <leader>n gt
 nnoremap <leader>m gT
 
