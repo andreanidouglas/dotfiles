@@ -61,6 +61,7 @@ cmp.setup({
         }
 })
 
+
 local opts = { noremap=true, silent=true }
 
 lsp.on_attach(function(client, bufnr)
@@ -82,6 +83,7 @@ lsp.on_attach(function(client, bufnr)
   vim.api.nvim_buf_set_keymap(bufnr, 'n', 'gr', '<cmd>lua vim.lsp.buf.references()<CR>', opts)
   vim.api.nvim_buf_set_keymap(bufnr, 'n', '<leader>f', '<cmd>lua vim.lsp.buf.formatting()<CR>', opts)
 
+  vim.api.nvim_buf_set_keymap(bufnr, 'n', '<leader>e', '<cmd>lua vim.diagnostic.open_float()<CR>', opts)
 
 end)
 
