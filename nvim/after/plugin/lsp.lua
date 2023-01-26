@@ -7,8 +7,7 @@ lsp.ensure_installed({
 	'sumneko_lua',
 	'gopls',
 	'rust_analyzer',
-	'clangd',
-	'jedi_language_server'
+	'clangd'
 })
 
 
