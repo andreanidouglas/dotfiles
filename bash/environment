@@ -13,6 +13,8 @@ LC_MEASUREMENT="en_US.UTF-8"; export LC_MEASUREMENT
 LC_IDENTIFICATION="en_US.UTF-8"; export LC_IDENTIFICATION
 LC_ALL=; export LC_ALL
 
+TERM=xterm-256color; export TERM
+
 # Terminal settings
 test -e /usr/local/bin/nvim && EDITOR=nvim || EDITOR=nano
 export EDITOR
