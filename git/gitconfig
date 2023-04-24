@@ -1,3 +1,6 @@
 [user]
 	email = andreani.dr@gmail.com
 	name = Douglas A
+
+[init]
+    defaultBranch = main
