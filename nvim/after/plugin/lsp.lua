@@ -3,12 +3,10 @@ lsp.preset('recommended')
 
 lsp.ensure_installed({
 	'tsserver',
-	'eslint',
 	'gopls',
 	'rust_analyzer',
-    'rustfmt',
 	'clangd',
-    'lua_language_server',
+    'lua_ls',
 })
 
 

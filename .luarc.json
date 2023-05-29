@@ -1,0 +1,33 @@
+{
+    "workspace.library": [
+        "/home/cmte/.config/nvim",
+        "/home/cmte/.config/nvim/plugged/plenary.nvim",
+        "/home/cmte/.config/nvim/plugged/telescope.nvim",
+        "/home/cmte/.config/nvim/plugged/material.nvim",
+        "/home/cmte/.config/nvim/plugged/nvim-treesitter",
+        "/home/cmte/.config/nvim/plugged/nvim-lspconfig",
+        "/home/cmte/.config/nvim/plugged/mason.nvim",
+        "/home/cmte/.config/nvim/plugged/mason-lspconfig.nvim",
+        "/home/cmte/.config/nvim/plugged/nvim-cmp",
+        "/home/cmte/.config/nvim/plugged/cmp-buffer",
+        "/home/cmte/.config/nvim/plugged/cmp-path",
+        "/home/cmte/.config/nvim/plugged/cmp_luasnip",
+        "/home/cmte/.config/nvim/plugged/cmp-nvim-lsp",
+        "/home/cmte/.config/nvim/plugged/cmp-nvim-lua",
+        "/home/cmte/.config/nvim/plugged/LuaSnip",
+        "/home/cmte/.config/nvim/plugged/friendly-snippets",
+        "/home/cmte/.config/nvim/plugged/lsp-zero.nvim",
+        "/home/cmte/.config/nvim/plugged/nvim-web-devicons",
+        "/home/cmte/.local/share/nvim/site",
+        "/usr/local/share/nvim/runtime",
+        "/usr/local/share/nvim/runtime/pack/dist/opt/matchit",
+        "/usr/local/lib/nvim",
+        "/home/cmte/.config/nvim/plugged/cmp-buffer/after",
+        "/home/cmte/.config/nvim/plugged/cmp-path/after",
+        "/home/cmte/.config/nvim/plugged/cmp_luasnip/after",
+        "/home/cmte/.config/nvim/plugged/cmp-nvim-lsp/after",
+        "/home/cmte/.config/nvim/plugged/cmp-nvim-lua/after",
+        "/home/cmte/.config/nvim/after",
+        "${3rd}/luassert/library"
+    ]
+}
