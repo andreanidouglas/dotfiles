@@ -6,4 +6,4 @@ test -d $HOME/.oh-my-zsh || sh -c "$(curl -fsSL https://raw.githubusercontent.co
 
 test -d $HOME/.zshrc || rm $HOME/.zshrc
 
-ln -s zshrc $HOME/.zshrc
+ln -s $HOME/dotfiles/zsh/zshrc $HOME/.zshrc
