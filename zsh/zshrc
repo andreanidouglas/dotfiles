@@ -112,7 +112,6 @@ PATH=$PATH:/usr/local/go/bin
 
 #bun
 PATH=$PATH:$HOME/.bun/bin
-
 # local bin
 PATH=$PATH:$HOME/.local/bin
 
@@ -121,3 +120,11 @@ export PATH
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+if [ ! -f /usr/local/bin/nvim ]; then
+	export EDITOR=nano
+else
+	export EDITOR=nvim
+fi
+
+export EDITOR
