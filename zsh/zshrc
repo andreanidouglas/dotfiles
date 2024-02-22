@@ -72,6 +72,7 @@ ZSH_THEME="robbyrussell"
 # Add wisely, as too many plugins slow down shell startup.
 plugins=(git ssh-agent rust)
 
+zstyle :omz:plugins:ssh-agent identities ~/.ssh/{github,ansible}
 source $ZSH/oh-my-zsh.sh
 
 # User configuration
@@ -130,3 +131,9 @@ else
 fi
 
 export EDITOR
+
+
+
+#THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
+export SDKMAN_DIR="$HOME/.sdkman"
+[[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"

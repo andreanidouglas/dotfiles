@@ -8,8 +8,8 @@ LOCAL=$HOME/.config/nvim
 # if $LOCAL does not exists, create it
 test -d $LOCAL || mkdir -p $LOCAL
 
-cp -r lua $LOCAL
-cp *.lua $LOCAL
+cp -r nvim/lua $LOCAL
+cp nvim/*.lua $LOCAL
 
 
 nvim --headless "+Lazy! sync" +qa
