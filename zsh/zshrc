@@ -117,6 +117,8 @@ PATH=$PATH:$HOME/.bun/bin
 # local bin
 PATH=$PATH:$HOME/.local/bin
 
+#zig
+PATH=$PATH:/opt/zig
 
 export PATH
 
