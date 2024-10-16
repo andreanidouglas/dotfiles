@@ -120,6 +120,10 @@ PATH=$PATH:$HOME/.local/bin
 #zig
 PATH=$PATH:/opt/zig
 
+#gdb 
+#
+alias gdb="gdb -q"
+
 export PATH
 
 export NVM_DIR="$HOME/.nvm"
