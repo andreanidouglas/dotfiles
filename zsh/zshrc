@@ -120,6 +120,11 @@ PATH=$PATH:$HOME/.local/bin
 #zig
 PATH=$PATH:/opt/zig
 
+
+# deno
+#
+PATH=$PATH:$HOME/.deno/bin
+
 #gdb 
 #
 alias gdb="gdb -q"
@@ -138,7 +143,7 @@ fi
 
 export EDITOR
 
-
+export DOCKER_HOST=unix:///run/user/1000/podman/podman.sock
 
 #THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
 export SDKMAN_DIR="$HOME/.sdkman"
