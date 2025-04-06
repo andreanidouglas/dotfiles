@@ -124,7 +124,7 @@ PATH=$PATH:/opt/zig
 
 #node 
 #
-PATH=$PATH:/.node/bin
+PATH=$PATH:$HOME/.node/bin
 
 # deno
 #
