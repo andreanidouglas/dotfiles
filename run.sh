@@ -1,7 +1,7 @@
 #!/bin/sh
 set -x
 
-for f in X bash nvim openbox git terminator zsh
+for f in nvim bash openbox git terminator zsh wezterm
 do
 	sh $f/main.sh
 	echo "$f [OK]"
