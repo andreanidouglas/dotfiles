@@ -143,3 +143,6 @@ fi
 export DOCKER_HOST=unix://$XDG_RUNTIME_DIR/podman/podman.sock
 export EDITOR
 export PATH
+
+# opencode
+export PATH=/home/cmte/.opencode/bin:$PATH
