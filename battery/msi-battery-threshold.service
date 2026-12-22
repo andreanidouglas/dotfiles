@@ -1,0 +1,12 @@
+[Unit]
+Description=Set MSI EC battery charge thresholds
+After=systemd-modules-load.service
+Requires=systemd-modules-load.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/msi-battery-thresholds
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
