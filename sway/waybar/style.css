@@ -27,12 +27,13 @@ window#waybar {
     background: #ff8a80;
 }
 
-#window, #clock, #battery, #network, #pulseaudio, #disk, #custom-weather, #tray {
+#window, #clock, #battery, #network, #pulseaudio, #disk, #custom-weather, #mpris, #tray {
     padding: 0 9px;
 }
 
 #clock { color: #80cbc4; }
 #disk, #custom-weather { color: #b0bec5; }
+#mpris { color: #80cbc4; }
 #custom-weather.weather { color: #80cbc4; }
 #custom-weather.unavailable { color: #ffcc80; }
 #battery.warning { color: #ffcc80; }

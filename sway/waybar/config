@@ -5,7 +5,7 @@
     "spacing": 4,
     "modules-left": ["sway/workspaces"],
     "modules-center": ["sway/window"],
-    "modules-right": ["disk", "custom/weather", "network", "pulseaudio", "battery", "clock", "tray"],
+    "modules-right": ["disk", "custom/weather", "mpris", "network", "pulseaudio", "battery", "clock", "tray"],
     "sway/workspaces": {
         "disable-scroll": true,
         "all-outputs": true,
@@ -43,6 +43,20 @@
         "format": " {percentage_used}% ({used}/{total})",
         "tooltip-format": "{path}: {used} used of {total} ({percentage_used}%)",
         "states": {"warning": 80, "critical": 90}
+    },
+    "mpris": {
+        "format": "{player_icon} {dynamic}",
+        "format-paused": "{status_icon} {dynamic}",
+        "tooltip-format": "{player}: {artist} — {title}",
+        "tooltip-format-paused": "{player}: {artist} — {title}",
+        "player-icons": {"default": "▶", "chromium": ""},
+        "status-icons": {"paused": "", "playing": ""},
+        "dynamic-order": ["artist", "title"],
+        "dynamic-len": 32,
+        "on-click": "playerctl play-pause",
+        "on-double-click": "playerctl next",
+        "on-scroll-up": "playerctl next",
+        "on-scroll-down": "playerctl previous"
     },
     "custom/weather": {
         "exec": "sh -c '$HOME/.config/waybar/weather.sh'",
