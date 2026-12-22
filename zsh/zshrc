@@ -72,7 +72,7 @@ COMPLETION_WAITING_DOTS="true"
 # Add wisely, as too many plugins slow down shell startup.
 plugins=(git ssh-agent rust fzf)
 
-zstyle :omz:plugins:ssh-agent identities ~/.ssh/{github,ansible,digitalocean}
+zstyle :omz:plugins:ssh-agent identities ~/.ssh/{github}
 source $ZSH/oh-my-zsh.sh
 
 # User configuration
