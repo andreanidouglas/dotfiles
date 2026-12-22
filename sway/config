@@ -19,6 +19,7 @@ font pango:Bitstream Vera Sans 10
 # Touchpad behavior.
 input type:touchpad {
     tap enabled
+    natural_scroll enabled
 }
 
 # Start the basic desktop services.
