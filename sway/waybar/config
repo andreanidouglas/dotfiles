@@ -1,0 +1,56 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 30,
+    "spacing": 4,
+    "modules-left": ["sway/workspaces"],
+    "modules-center": ["sway/window"],
+    "modules-right": ["disk", "custom/weather", "network", "pulseaudio", "battery", "clock", "tray"],
+    "sway/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "format": "{name}"
+    },
+    "sway/window": {
+        "max-length": 80,
+        "rewrite": {"": "Sway"}
+    },
+    "clock": {
+        "format": "{:%a %d %b  %H:%M}",
+        "tooltip-format": "{:%A, %d %B %Y}"
+    },
+    "battery": {
+        "format": "{capacity}% {icon}",
+        "format-icons": ["󰂎", "󰁺", "󰁼", "󰁾", "󰂀", "󰂂", "󰁹"],
+        "states": {"warning": 30, "critical": 15}
+    },
+    "network": {
+        "format-wifi": "  {signalStrength}%",
+        "format-ethernet": "󰈀  {ifname}",
+        "format-disconnected": "󰖪 offline",
+        "tooltip-format": "{ifname}: {ipaddr}"
+    },
+    "pulseaudio": {
+        "format": "{volume}% {icon}",
+        "format-muted": "󰝟 muted",
+        "format-icons": {"default": ["󰕿", "󰖀", "󰕾"]},
+        "on-click": "pavucontrol"
+    },
+    "disk": {
+        "path": "/",
+        "interval": 30,
+        "unit": "GB",
+        "format": " {percentage_used}% ({used}/{total})",
+        "tooltip-format": "{path}: {used} used of {total} ({percentage_used}%)",
+        "states": {"warning": 80, "critical": 90}
+    },
+    "custom/weather": {
+        "exec": "sh -c '$HOME/.config/waybar/weather.sh'",
+        "return-type": "json",
+        "interval": 900,
+        "signal": 8,
+        "format": "{}",
+        "on-click": "pkill -RTMIN+8 waybar"
+    },
+    "tray": {"spacing": 8}
+}

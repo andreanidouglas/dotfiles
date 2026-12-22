@@ -1,0 +1,22 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+	  "local": {
+		  "name": "odin-local",
+		  "npm": "@ai-sdk/openai-compatible",
+		  "options": {
+			  "baseURL": "http://192.168.100.179:3129"
+		  },
+		  "models": {
+			  "model": {
+				  "name": "Local GGUF",
+				  "options": {
+					  "reasoningEffort": "low",
+					   "reasoningSummary": "auto"
+				  },
+				  "modalities": {"input": ["text", "image"],"output": ["text"]}
+			  }
+		  }
+	  }
+  }
+}

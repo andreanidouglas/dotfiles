@@ -1,0 +1,14 @@
+font=Bitstream Vera Sans 10
+background-color=#263238eF
+text-color=#eceff1
+border-color=#80cbc4
+progress-color=over #455a64
+border-size=2
+border-radius=5
+padding=12
+margin=12
+width=360
+default-timeout=5000
+icons=1
+max-icon-size=48
+anchor=top-right

@@ -10,7 +10,9 @@ for script in \
 	"$ROOT_DIR/git/main.sh" \
 	"$ROOT_DIR/terminator/main.sh" \
 	"$ROOT_DIR/zsh/main.sh" \
-	"$ROOT_DIR/wezterm/main.sh"
+	"$ROOT_DIR/wezterm/main.sh" \
+	"$ROOT_DIR/sway/main.sh" \
+	"$ROOT_DIR/opencode/main.sh"
 do
 	sh "$script"
 	dir=${script%/*}

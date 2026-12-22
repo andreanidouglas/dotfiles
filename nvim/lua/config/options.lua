@@ -25,9 +25,21 @@ opt.expandtab = true
 opt.shiftwidth = 4
 opt.tabstop = 4
 opt.softtabstop = 4
+opt.smarttab = true
 opt.breakindent = true
 opt.undofile = true
 opt.confirm = true
+
+-- Keep four-space indentation consistent across every language and filetype.
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "*",
+  callback = function()
+    vim.opt_local.expandtab = true
+    vim.opt_local.shiftwidth = 4
+    vim.opt_local.tabstop = 4
+    vim.opt_local.softtabstop = 4
+  end,
+})
 
 vim.diagnostic.config({
   severity_sort = true,
