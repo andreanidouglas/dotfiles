@@ -105,30 +105,23 @@ alias vim=nvim
 alias ls='ls --color'
 alias grep='grep --color'
 
-#rust 
-PATH=$PATH:$HOME/.cargo/bin
+export PYTHONUSERBASE="$HOME/.local"
+export NPM_CONFIG_PREFIX="$HOME/.npm-global"
 
-#go
-PATH=$PATH:/usr/local/go/bin
-PATH=$PATH:$HOME/go/bin
-
-#bun
-PATH=$PATH:$HOME/.bun/bin
-
-# local bin
-PATH=$PATH:$HOME/.local/bin
-
-#zig
-#
-PATH=$PATH:/opt/zig
-
-#node 
-#
-PATH=$PATH:$HOME/.node/bin
-
-# deno
-#
-PATH=$PATH:$HOME/.deno/bin
+for dir in \
+  "$HOME/.cargo/bin" \
+  /usr/local/go/bin \
+  "$HOME/go/bin" \
+  "$NPM_CONFIG_PREFIX/bin" \
+  "$HOME/.bun/bin" \
+  "$HOME/.local/bin" \
+  /opt/zig \
+  "$HOME/.node/bin" \
+  "$HOME/.deno/bin" \
+  "$HOME/.opencode/bin"
+do
+  [ -d "$dir" ] && PATH="$PATH:$dir"
+done
 
 #gdb 
 #
@@ -145,4 +138,4 @@ export EDITOR
 export PATH
 
 # opencode
-export PATH=/home/cmte/.opencode/bin:$PATH
+export PATH

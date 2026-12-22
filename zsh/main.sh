@@ -1,9 +1,10 @@
 #!/bin/sh
+set -eu
 
-HOME=/home/cmte
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 
-test -d $HOME/.oh-my-zsh || sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+if [ ! -d "${HOME:?}/.oh-my-zsh" ]; then
+	sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" --unattended
+fi
 
-test -d $HOME/.zshrc || rm $HOME/.zshrc
-
-ln -s $HOME/dotfiles/zsh/zshrc $HOME/.zshrc
+ln -sfn "$SCRIPT_DIR/zshrc" "$HOME/.zshrc"

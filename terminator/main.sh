@@ -1,5 +1,6 @@
 #!/bin/sh
-HOME=/home/cmte
+set -eu
 
-test -d $HOME/.config/terminator || mkdir -p $HOME/.config/terminator
-cp terminator/config $HOME/.config/terminator
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+mkdir -p "${HOME:?}/.config/terminator"
+cp "$SCRIPT_DIR/config" "$HOME/.config/terminator/config"

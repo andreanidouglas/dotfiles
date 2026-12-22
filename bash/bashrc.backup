@@ -1,5 +1,5 @@
 # Default bashrc file
-DOTFILES=/home/cmte/dotfiles/bash; export DOTFILES
+DOTFILES="$HOME/dotfiles/bash"; export DOTFILES
 
 # Set bash-completion
 if ! shopt -oq posix; then
@@ -24,9 +24,10 @@ export PS1="[\u@\h \W]\\$ \[$(tput sgr0)\]"
 [ -f $DOTFILES/paths ] && . $DOTFILES/paths
 [ -f $DOTFILES/environment ] && . $DOTFILES/environment
 [ -f $DOTFILES/ps1 ] && . $DOTFILES/ps1
-source "$HOME/.cargo/env"
+if [ -f "$HOME/.cargo/env" ]; then
+  . "$HOME/.cargo/env"
+fi
 
 # enable firefox hw renderer
 export MOZ_X11_EGL=1
-. "$HOME/.cargo/env"
 

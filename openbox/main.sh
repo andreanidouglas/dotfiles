@@ -1,5 +1,7 @@
 #!/bin/sh
-HOME=/home/cmte
+set -eu
 
-test -d $HOME/.config/openbox || mkdir -p $HOME/.config/openbox
-cp openbox/config/* $HOME/.config/openbox/
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+CONFIG_DIR="${HOME:?}/.config/openbox"
+mkdir -p "$CONFIG_DIR"
+cp "$SCRIPT_DIR/config/"* "$CONFIG_DIR/"

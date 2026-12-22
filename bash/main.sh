@@ -1,5 +1,5 @@
 #!/bin/sh
-HOME=/home/cmte
-DOTFILES=/home/cmte/dotfiles
-rm /home/cmte/.bashrc
-ln -s $DOTFILES/bash/bashrc $HOME/.bashrc
+set -eu
+
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+ln -sfn "$SCRIPT_DIR/bashrc" "${HOME:?}/.bashrc"

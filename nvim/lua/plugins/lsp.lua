@@ -4,13 +4,13 @@ return {
     dependencies = {
       "williamboman/mason.nvim",
       "williamboman/mason-lspconfig.nvim",
-      "WhoIsSethDaniel/mason-tool-installer.nvim",
-      "hrsh7th/cmp-nvim-lsp",
     },
     config = function()
-      local capabilities = require("cmp_nvim_lsp").default_capabilities()
+      local servers = { "bashls", "clangd", "gopls", "lua_ls", "pyright", "rust_analyzer", "ts_ls" }
 
-      vim.lsp.config("*", { capabilities = capabilities })
+      vim.lsp.config("*", {
+        capabilities = vim.lsp.protocol.make_client_capabilities(),
+      })
       vim.lsp.config("lua_ls", {
         settings = {
           Lua = {
@@ -30,14 +30,6 @@ return {
           },
         },
       })
-      vim.lsp.config("basedpyright", {
-        settings = {
-          basedpyright = {
-            analysis = { typeCheckingMode = "standard", diagnosticMode = "workspace" },
-          },
-        },
-      })
-      vim.lsp.config("ruff", { init_options = { settings = { configurationPreference = "filesystem" } } })
       vim.lsp.config("clangd", {
         cmd = { "clangd", "--background-index", "--clang-tidy", "--completion-style=detailed", "--header-insertion=iwyu" },
       })
@@ -51,15 +43,9 @@ return {
       })
 
       require("mason").setup()
-      require("mason-tool-installer").setup({
-        ensure_installed = {
-          "gofumpt", "goimports", "black", "isort", "prettier", "clang-format", "stylua",
-        },
-        run_on_start = true,
-      })
       require("mason-lspconfig").setup({
-        ensure_installed = { "gopls", "basedpyright", "ruff", "ts_ls", "rust_analyzer", "clangd", "lua_ls" },
-        automatic_enable = { "gopls", "basedpyright", "ruff", "ts_ls", "rust_analyzer", "clangd", "lua_ls" },
+        ensure_installed = servers,
+        automatic_enable = true,
       })
 
       vim.api.nvim_create_autocmd("LspAttach", {

@@ -1,3 +1,5 @@
 #!/bin/sh
-HOME=/home/cmte
-cp git/gitconfig $HOME/.gitconfig
+set -eu
+
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+cp "$SCRIPT_DIR/gitconfig" "${HOME:?}/.gitconfig"

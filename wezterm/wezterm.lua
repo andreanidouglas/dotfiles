@@ -119,7 +119,7 @@ config.keys = {
 		action = wezterm.action.ActivateLastTab,
 	},
 	{
-		key = "p",
+		key = "P",
 		mods = "LEADER",
 		action = wezterm.action.ActivateCommandPalette,
 	},
